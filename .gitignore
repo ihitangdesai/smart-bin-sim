@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data (created when you run the demo)
+smartbin.db
+smartbin.db-wal
+smartbin.db-shm
+.site_id
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

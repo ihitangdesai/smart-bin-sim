@@ -1,0 +1,6 @@
+bin_id,location,sku,description,unit_weight_g,tare_weight_g,min_stock,start_qty
+B01,WALL-A / R1-C1,FAS-M3X10-SHCS,M3x10 socket head bolt (steel),1.2,85.0,30,120
+B02,WALL-A / R1-C2,FAS-M4-HEXNUT,M4 hex nut (steel),1.6,85.0,20,80
+B03,WALL-A / R1-C3,BRG-608-2RS,608-2RS ball bearing,12.0,110.0,8,25
+B04,WALL-A / R2-C1,ELE-CT-100X2.5,Cable tie 100x2.5 mm (nylon),0.9,85.0,40,150
+B05,WALL-A / R2-C2,FAS-M3-WASH,M3 flat washer (steel),0.4,70.0,50,200
